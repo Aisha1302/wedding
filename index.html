@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmad & Omnia — Wedding Invitation</title>
+  <title>Ahmad & Omnia | Wedding Invitation</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#531B24">
+  <meta name="description" content="You are invited to the wedding of Ahmad & Omnia — 13 December 2026, Elysee.">
+  <meta property="og:title" content="Ahmad & Omnia — Wedding Invitation">
+  <meta property="og:description" content="13 December 2026 · 8:00 PM · Elysee">
+  <meta property="og:image" content="images/05.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Tajawal:wght@400;500;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <button id="langBtn" class="lang-btn" aria-label="Switch language">العربية</button>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <p class="eyebrow reveal" data-i18n="intro">TOGETHER WITH THEIR FAMILIES</p>
+    <div class="arch reveal">
+      <img src="images/05.jpg" alt="Ahmad and Omnia">
+    </div>
+    <h1 class="names reveal names">
+      <span id="groomName">Ahmad</span>
+      <span class="amp">&amp;</span>
+      <span id="brideName">Omnia</span>
+    </h1>
+    <p class="invite reveal" data-i18n="invite">invite you to celebrate their wedding</p>
+    <div class="divider reveal"><span></span></div>
+    <p class="hero-date reveal" id="heroDate"></p>
+    <a href="#countdown" class="scroll-cue" aria-label="Scroll down">⌄</a>
+  </header>
+
+  <!-- COUNTDOWN -->
+  <section class="section" id="countdown">
+    <h2 class="title reveal" data-i18n="countdownTitle">Counting down to our day</h2>
+    <div class="countdown reveal" id="cd">
+      <div><b id="cdD">0</b><small data-i18n="days">Days</small></div>
+      <div><b id="cdH">0</b><small data-i18n="hours">Hours</small></div>
+      <div><b id="cdM">0</b><small data-i18n="minutes">Minutes</small></div>
+      <div><b id="cdS">0</b><small data-i18n="seconds">Seconds</small></div>
+    </div>
+    <p class="cd-done" id="cdDone" hidden data-i18n="today">The celebration begins tonight ♥</p>
+  </section>
+
+  <!-- DETAILS -->
+  <section class="section alt" id="details">
+    <h2 class="title reveal" data-i18n="saveTitle">Save the date</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="ico">📅</div>
+        <h3 data-i18n="when">Date</h3>
+        <p id="dateText" class="big"></p>
+      </article>
+      <article class="card reveal">
+        <div class="ico">🕗</div>
+        <h3 data-i18n="time">Time</h3>
+        <p id="timeText" class="big"></p>
+      </article>
+      <article class="card reveal">
+        <div class="ico">📍</div>
+        <h3 data-i18n="where">Place</h3>
+        <p id="placeText" class="big"></p>
+      </article>
+    </div>
+    <div class="actions reveal">
+      <a class="btn ghost" id="mapBtn" target="_blank" rel="noopener" data-i18n="openMap">Open in Maps</a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section" id="gallery">
+    <h2 class="title reveal" data-i18n="galleryTitle">Our moments</h2>
+    <p class="sub reveal" data-i18n="gallerySub">A few memories on the way to forever</p>
+    <div class="gallery" id="galleryGrid"></div>
+  </section>
+
+  <!-- MESSAGE -->
+  <section class="section alt" id="message">
+    <div class="message-card reveal">
+      <span class="message-ornament" aria-hidden="true">✧</span>
+      <h2 class="title" data-i18n="messageTitle">Your presence is the greatest gift</h2>
+      <div class="message-divider" aria-hidden="true"><span>♥</span></div>
+      <p class="message-text" data-i18n="messageBody">
+        As we begin this beautiful new chapter together, having you by our side
+        would make our happiness even more complete. We can't wait to share this
+        special day with you and create memories that will last forever.
+      </p>
+      <p class="message-signoff" data-i18n="messageSignoff">With love,</p>
+      <p class="message-names">Ahmad <span>&amp;</span> Omnia</p>
+      <span class="message-ornament bottom" aria-hidden="true">✧</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="script" id="footNames">Ahmad &amp; Omnia</p>
+    <p data-i18n="thanks">We can’t wait to celebrate with you</p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lb" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <img id="lbImg" alt="">
+    <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
